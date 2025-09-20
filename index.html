@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker - Monthly</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Expense Tracker (₹)</h1>
+
+    <div class="form">
+      <input type="text" id="expense-name" placeholder="Expense Name">
+      <input type="number" id="expense-amount" placeholder="Amount in ₹">
+      <button id="add-btn">Add</button>
+    </div>
+
+    <div class="filter">
+      <label for="month-filter">Select Month:</label>
+      <input type="month" id="month-filter">
+    </div>
+
+    <h2>Total Expenses for Selected Month: ₹<span id="total">0</span></h2>
+
+    <ul id="expense-list"></ul>
+
+    <button id="clear-btn">Clear All Expenses</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
